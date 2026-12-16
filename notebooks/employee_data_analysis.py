@@ -20,7 +20,7 @@ CHART_PATH.mkdir(parents=True, exist_ok=True)
 sns.set_theme(style="whitegrid")
 
 # 1. Load dataset
-df = pd.read_csv(DATA_PATH)
+df = pd.read_csv(DATA_PATH, sep="\t")
 
 df.replace(r"^\s*$", np.nan, regex=True, inplace=True)
 df.dropna(how="all", inplace=True)
